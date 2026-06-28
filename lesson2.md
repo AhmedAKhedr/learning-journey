@@ -1,4 +1,4 @@
-# Day 2 - Functions
+# lesson 2 - Functions
 
 ## Topics Covered
 - Function headers vs. function bodies.
